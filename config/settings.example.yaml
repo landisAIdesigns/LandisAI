@@ -1,0 +1,80 @@
+# PICARD Home OS — Example Configuration
+# Copy this file to settings.yaml and fill in your values
+
+system:
+  node_role: picard  # picard | riker | worf
+  home_name: "My Home"
+  timezone: "America/New_York"
+  log_level: INFO
+
+nodes:
+  picard:
+    host: 192.168.1.10
+    port: 8000
+  riker:
+    host: 192.168.1.11
+    port: 8001
+  worf:
+    host: 192.168.1.12
+    port: 8002
+
+anthropic:
+  api_key: YOUR_ANTHROPIC_API_KEY
+  model: claude-opus-4-6
+  orchestrator_model: claude-opus-4-6
+  agent_model: claude-sonnet-4-6
+
+home_assistant:
+  url: http://homeassistant.local:8123
+  token: YOUR_HA_LONG_LIVED_TOKEN
+
+twilio:
+  account_sid: YOUR_TWILIO_ACCOUNT_SID
+  auth_token: YOUR_TWILIO_AUTH_TOKEN
+  phone_number: "+15551234567"
+  user_phone: "+15559876543"
+
+gspro:
+  host: 192.168.1.50
+  port: 921
+  data_dir: /data/gspro
+
+weather:
+  station_url: http://192.168.1.60/weather
+  api_key: YOUR_WEATHER_API_KEY
+
+database:
+  url: sqlite:///data/picard.db
+
+redis:
+  host: localhost
+  port: 6379
+
+cameras:
+  - id: front_door
+    name: "Front Door"
+    url: rtsp://192.168.1.100:554/stream
+    zone: entry
+  - id: backyard
+    name: "Backyard"
+    url: rtsp://192.168.1.101:554/stream
+    zone: exterior
+
+home:
+  floor_plan: config/floor_plan.json
+  rooms:
+    - id: kitchen
+      name: "Kitchen"
+      floor: 1
+    - id: living_room
+      name: "Living Room"
+      floor: 1
+    - id: master_bedroom
+      name: "Master Bedroom"
+      floor: 2
+    - id: simulator_room
+      name: "Simulator Room"
+      floor: 1
+    - id: garage
+      name: "Garage"
+      floor: 0

@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "home_name": "My Home",
+  "devices": [
+    {"id": "kitchen_lights", "name": "Kitchen Lights", "type": "light", "room_id": "kitchen", "zone": "interior", "ha_entity_id": "light.kitchen"},
+    {"id": "kitchen_plug_1", "name": "Coffee Maker", "type": "plug", "room_id": "kitchen", "zone": "interior", "ha_entity_id": "switch.coffee_maker"},
+    {"id": "living_room_lights", "name": "Living Room Lights", "type": "light", "room_id": "living_room", "zone": "interior", "ha_entity_id": "light.living_room"},
+    {"id": "living_room_tv", "name": "Living Room TV", "type": "media_player", "room_id": "living_room", "zone": "interior", "ha_entity_id": "media_player.living_room"},
+    {"id": "master_bed_lights", "name": "Master Bedroom Lights", "type": "light", "room_id": "master_bedroom", "zone": "interior", "ha_entity_id": "light.master_bedroom"},
+    {"id": "master_bed_blinds", "name": "Master Bedroom Blinds", "type": "cover", "room_id": "master_bedroom", "zone": "interior", "ha_entity_id": "cover.master_bedroom_blinds"},
+    {"id": "thermostat_main", "name": "Main Thermostat", "type": "thermostat", "room_id": "living_room", "zone": "interior", "ha_entity_id": "climate.main_thermostat"},
+    {"id": "front_door_lock", "name": "Front Door Lock", "type": "lock", "room_id": "entry", "zone": "entry", "ha_entity_id": "lock.front_door"},
+    {"id": "back_door_lock", "name": "Back Door Lock", "type": "lock", "room_id": "entry", "zone": "entry", "ha_entity_id": "lock.back_door"},
+    {"id": "porch_light", "name": "Porch Light", "type": "light", "room_id": "entry", "zone": "exterior", "ha_entity_id": "light.porch_light"},
+    {"id": "simulator_projector", "name": "Simulator Projector", "type": "switch", "room_id": "simulator_room", "zone": "interior", "ha_entity_id": "switch.simulator_projector"},
+    {"id": "simulator_lights", "name": "Simulator Room Lights", "type": "light", "room_id": "simulator_room", "zone": "interior", "ha_entity_id": "light.simulator_room"},
+    {"id": "garage_door", "name": "Garage Door", "type": "cover", "room_id": "garage", "zone": "entry", "ha_entity_id": "cover.garage_door"},
+    {"id": "entry_lights", "name": "Entry Lights", "type": "light", "room_id": "entry", "zone": "interior", "ha_entity_id": "light.entry_lights"},
+    {"id": "guest_room_lights", "name": "Guest Room Lights", "type": "light", "room_id": "guest_room", "zone": "interior", "ha_entity_id": "light.guest_room"},
+    {"id": "sprinkler_front", "name": "Front Yard Sprinkler", "type": "sprinkler", "room_id": "exterior", "zone": "exterior", "ha_entity_id": "switch.sprinkler_front"},
+    {"id": "sprinkler_back", "name": "Back Yard Sprinkler", "type": "sprinkler", "room_id": "exterior", "zone": "exterior", "ha_entity_id": "switch.sprinkler_back"}
+  ]
+}
